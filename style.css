@@ -1,0 +1,14 @@
+.hero-img {
+    height: 60vh;
+    object-fit: cover;
+}
+
+/* smooth hover effect */
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
